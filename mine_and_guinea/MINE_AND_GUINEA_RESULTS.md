@@ -8,13 +8,13 @@ December 27, 2026. Analysis by Claude for @IntelWalrus.
 
 | Where | What changed | When |
 | --- | --- | --- |
-| Beside the track, 26.843 N, 7.452 W | Black pile appears. Its darkest part covers about 2 hectares by December. Dark dust spreads from it in changing directions | From January 2026, still active in December |
-| Rail loop, about 26.750 N, 7.466 W | Storage beds built and linked to the loop. Beds turn black | Link in place by about May, black from September |
-| Plant, about 26.737 N, 7.485 W | Processing plant and a conveyor of about 2 km built. Plant area turns black | Built by about spring 2026, black from October |
+| Beside the track, 26.843 N, 7.452 W | Black pile appears. Its darkest part covers about 2 hectares by December. Dark dust spreads from it in changing directions | First dark patch December 28, 2025, clear pile by January 7, 2026, still there in December 2026 |
+| Rail loop, about 26.750 N, 7.466 W | Storage beds built and linked to the loop. Beds turn black | Link in place by about May. Small dark patch from July 23, filling steadily from about August 20 |
+| Plant, about 26.737 N, 7.485 W | Processing plant and a conveyor of about 2 km built. Plant area turns black | Built by about spring 2026. Small dark patch from mid-August, much larger from October |
 | Mine pit, about 26.729 N, 7.518 W | A new dark pile grows east of the pit. The pit itself changes little | From January 2026 |
 
 - The black material closely matches the color of the dark rock in the mine's own piles. It is probably ore. Images alone cannot prove it.
-- Officials said the first processing unit would open at the end of April 2026. The first sign of material at the plant and beds is in September and October. That suggests a start about five months late.
+- Officials said the first processing unit would open at the end of April 2026. The beds began filling steadily in late August. That suggests a start about four months late. (Corrected December 27, 2026: an earlier version used monthly averages and said September, five months late.)
 - The images do not show how much ore was moved. The trackside pile has not clearly shrunk.
 - Parked trains in the rail yard could not be told apart from the rails.
 
