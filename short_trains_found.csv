@@ -1,0 +1,12 @@
+date,km_from_bechar,length_m,speed_kmh,type_by_length,blind_votes_of_4
+2026-02-13,167.8,372,68,freight,4
+2026-04-22,688.6,373,95,freight,4
+2026-08-12,689.3,317,92,freight,2
+2026-08-20,895.1,471,66,freight,3
+2026-09-09,907.1,446,50,freight,4
+2026-09-29,412.7,323,70,freight,4
+2026-10-12,874.4,275,60,freight,4
+2026-02-11,605.3,160,82,passenger,not in blind review
+2026-02-23,223.6,144,89,passenger,not in blind review
+2026-03-03,678.6,170,80,passenger,not in blind review
+2026-03-05,213.8,141,57,passenger,not in blind review

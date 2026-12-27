@@ -1,0 +1,1574 @@
+[
+{
+"kind": "mauritania_empty",
+"date": "2024-05-18",
+"strip": 1
+},
+{
+"kind": "algeria_candidate",
+"section": 24,
+"date": "2026-12-05",
+"from_km": 245.95,
+"to_km": 247.32,
+"length_m": 1370,
+"dark": -11.1,
+"strip": 2
+},
+{
+"kind": "algeria_candidate",
+"section": 92,
+"date": "2026-07-21",
+"from_km": 925.38,
+"to_km": 926.79,
+"length_m": 1410,
+"dark": -9.3,
+"strip": 3
+},
+{
+"kind": "mauritania_empty",
+"date": "2025-06-04",
+"strip": 4
+},
+{
+"kind": "algeria_candidate",
+"section": 55,
+"date": "2026-02-01",
+"from_km": 560.08,
+"to_km": 561.72,
+"length_m": 1640,
+"dark": -9.0,
+"strip": 5
+},
+{
+"kind": "mauritania_empty",
+"date": "2022-03-05",
+"strip": 6
+},
+{
+"kind": "algeria_candidate",
+"section": 59,
+"date": "2026-11-28",
+"from_km": 596.17,
+"to_km": 601.94,
+"length_m": 5770,
+"dark": -13.0,
+"strip": 7
+},
+{
+"kind": "algeria_empty",
+"section": 51,
+"date": "2026-06-01",
+"from_km": 518.67,
+"to_km": 521.67,
+"strip": 8
+},
+{
+"kind": "mauritania_empty",
+"date": "2022-11-30",
+"strip": 9
+},
+{
+"kind": "algeria_empty",
+"section": 46,
+"date": "2026-07-16",
+"from_km": 458.78,
+"to_km": 461.78,
+"strip": 10
+},
+{
+"kind": "algeria_candidate",
+"section": 12,
+"date": "2026-02-03",
+"from_km": 128.06,
+"to_km": 129.95,
+"length_m": 1890,
+"dark": -9.4,
+"strip": 11
+},
+{
+"kind": "mauritania_train",
+"date": "2024-03-29",
+"length_m": 1590,
+"dark": -11.9,
+"strip": 12
+},
+{
+"kind": "algeria_candidate",
+"section": 41,
+"date": "2026-02-01",
+"from_km": 418.08,
+"to_km": 420.56,
+"length_m": 2480,
+"dark": -11.3,
+"strip": 13
+},
+{
+"kind": "algeria_candidate",
+"section": 24,
+"date": "2026-09-06",
+"from_km": 246.06,
+"to_km": 247.29,
+"length_m": 1230,
+"dark": -9.6,
+"strip": 14
+},
+{
+"kind": "algeria_candidate",
+"section": 27,
+"date": "2026-12-05",
+"from_km": 272.34,
+"to_km": 273.4,
+"length_m": 1060,
+"dark": -10.2,
+"strip": 15
+},
+{
+"kind": "algeria_empty",
+"section": 23,
+"date": "2026-08-02",
+"from_km": 231.21,
+"to_km": 234.21,
+"strip": 16
+},
+{
+"kind": "algeria_empty",
+"section": 48,
+"date": "2026-06-06",
+"from_km": 487.8,
+"to_km": 490.8,
+"strip": 17
+},
+{
+"kind": "algeria_empty",
+"section": 65,
+"date": "2026-09-09",
+"from_km": 654.89,
+"to_km": 657.89,
+"strip": 18
+},
+{
+"kind": "algeria_candidate",
+"section": 6,
+"date": "2026-10-16",
+"from_km": 63.06,
+"to_km": 65.05,
+"length_m": 1990,
+"dark": -11.9,
+"strip": 19
+},
+{
+"kind": "algeria_candidate",
+"section": 40,
+"date": "2026-07-13",
+"from_km": 405.14,
+"to_km": 406.53,
+"length_m": 1390,
+"dark": -9.3,
+"strip": 20
+},
+{
+"kind": "mauritania_train",
+"date": "2022-10-16",
+"length_m": 2220,
+"dark": -17.2,
+"strip": 21
+},
+{
+"kind": "algeria_candidate",
+"section": 29,
+"date": "2026-02-03",
+"from_km": 294.0,
+"to_km": 296.52,
+"length_m": 2520,
+"dark": -9.4,
+"strip": 22
+},
+{
+"kind": "mauritania_train",
+"date": "2024-07-17",
+"length_m": 1470,
+"dark": -11.8,
+"strip": 23
+},
+{
+"kind": "algeria_candidate",
+"section": 58,
+"date": "2026-11-28",
+"from_km": 585.7,
+"to_km": 590.08,
+"length_m": 4380,
+"dark": -12.8,
+"strip": 24
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-04-17",
+"from_km": 607.01,
+"to_km": 608.58,
+"length_m": 1570,
+"dark": -9.2,
+"strip": 25
+},
+{
+"kind": "algeria_candidate",
+"section": 58,
+"date": "2026-12-23",
+"from_km": 585.7,
+"to_km": 587.87,
+"length_m": 2170,
+"dark": -9.8,
+"strip": 26
+},
+{
+"kind": "algeria_candidate",
+"section": 48,
+"date": "2026-11-28",
+"from_km": 486.37,
+"to_km": 492.5,
+"length_m": 6130,
+"dark": -10.1,
+"strip": 27
+},
+{
+"kind": "algeria_candidate",
+"section": 68,
+"date": "2026-02-01",
+"from_km": 683.89,
+"to_km": 688.65,
+"length_m": 4760,
+"dark": -9.8,
+"strip": 28
+},
+{
+"kind": "algeria_empty",
+"section": 68,
+"date": "2026-07-29",
+"from_km": 683.67,
+"to_km": 686.67,
+"strip": 29
+},
+{
+"kind": "algeria_candidate",
+"section": 49,
+"date": "2026-10-11",
+"from_km": 493.21,
+"to_km": 494.78,
+"length_m": 1570,
+"dark": -9.3,
+"strip": 30
+},
+{
+"kind": "algeria_candidate",
+"section": 61,
+"date": "2026-02-01",
+"from_km": 619.91,
+"to_km": 621.98,
+"length_m": 2070,
+"dark": -10.5,
+"strip": 31
+},
+{
+"kind": "mauritania_empty",
+"date": "2022-08-02",
+"strip": 32
+},
+{
+"kind": "algeria_empty",
+"section": 92,
+"date": "2026-02-21",
+"from_km": 919.58,
+"to_km": 922.58,
+"strip": 33
+},
+{
+"kind": "algeria_candidate",
+"section": 82,
+"date": "2026-08-13",
+"from_km": 822.12,
+"to_km": 824.0,
+"length_m": 1880,
+"dark": -11.3,
+"strip": 34
+},
+{
+"kind": "algeria_candidate",
+"section": 1,
+"date": "2026-04-14",
+"from_km": 11.64,
+"to_km": 15.34,
+"length_m": 3700,
+"dark": -9.1,
+"strip": 35
+},
+{
+"kind": "algeria_candidate",
+"section": 18,
+"date": "2026-03-15",
+"from_km": 186.16,
+"to_km": 187.2,
+"length_m": 1040,
+"dark": -10.5,
+"strip": 36
+},
+{
+"kind": "algeria_candidate",
+"section": 71,
+"date": "2026-02-01",
+"from_km": 710.07,
+"to_km": 714.63,
+"length_m": 4560,
+"dark": -13.0,
+"strip": 37
+},
+{
+"kind": "algeria_empty",
+"section": 92,
+"date": "2026-09-01",
+"from_km": 924.77,
+"to_km": 927.77,
+"strip": 38
+},
+{
+"kind": "algeria_empty",
+"section": 54,
+"date": "2026-10-14",
+"from_km": 547.63,
+"to_km": 550.63,
+"strip": 39
+},
+{
+"kind": "algeria_candidate",
+"section": 4,
+"date": "2026-10-16",
+"from_km": 43.06,
+"to_km": 45.97,
+"length_m": 2910,
+"dark": -18.5,
+"strip": 40
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-10-04",
+"from_km": 814.85,
+"to_km": 817.96,
+"length_m": 3110,
+"dark": -9.7,
+"strip": 41
+},
+{
+"kind": "mauritania_empty",
+"date": "2023-12-30",
+"strip": 42
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-03-16",
+"from_km": 814.85,
+"to_km": 817.42,
+"length_m": 2570,
+"dark": -9.3,
+"strip": 43
+},
+{
+"kind": "algeria_empty",
+"section": 25,
+"date": "2026-06-03",
+"from_km": 258.61,
+"to_km": 261.61,
+"strip": 44
+},
+{
+"kind": "algeria_candidate",
+"section": 1,
+"date": "2026-12-25",
+"from_km": 18.09,
+"to_km": 20.94,
+"length_m": 2850,
+"dark": -9.4,
+"strip": 45
+},
+{
+"kind": "mauritania_train",
+"date": "2025-01-03",
+"length_m": 1140,
+"dark": -13.9,
+"strip": 46
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-07-24",
+"from_km": 814.85,
+"to_km": 817.43,
+"length_m": 2580,
+"dark": -13.4,
+"strip": 47
+},
+{
+"kind": "algeria_candidate",
+"section": 59,
+"date": "2026-03-28",
+"from_km": 597.36,
+"to_km": 601.47,
+"length_m": 4110,
+"dark": -9.4,
+"strip": 48
+},
+{
+"kind": "algeria_candidate",
+"section": 59,
+"date": "2026-09-29",
+"from_km": 596.17,
+"to_km": 601.69,
+"length_m": 5520,
+"dark": -10.3,
+"strip": 49
+},
+{
+"kind": "mauritania_empty",
+"date": "2024-03-29",
+"strip": 50
+},
+{
+"kind": "algeria_candidate",
+"section": 16,
+"date": "2026-03-30",
+"from_km": 165.0,
+"to_km": 168.02,
+"length_m": 3020,
+"dark": -10.8,
+"strip": 51
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-02-01",
+"from_km": 598.21,
+"to_km": 609.97,
+"length_m": 11760,
+"dark": -11.6,
+"strip": 52
+},
+{
+"kind": "algeria_candidate",
+"section": 51,
+"date": "2026-11-28",
+"from_km": 515.96,
+"to_km": 523.09,
+"length_m": 7130,
+"dark": -12.0,
+"strip": 53
+},
+{
+"kind": "algeria_empty",
+"section": 58,
+"date": "2026-06-01",
+"from_km": 587.86,
+"to_km": 590.86,
+"strip": 54
+},
+{
+"kind": "algeria_candidate",
+"section": 62,
+"date": "2026-02-01",
+"from_km": 622.62,
+"to_km": 624.81,
+"length_m": 2190,
+"dark": -10.6,
+"strip": 55
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-12-21",
+"from_km": 814.85,
+"to_km": 816.99,
+"length_m": 2140,
+"dark": -10.0,
+"strip": 56
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-02-16",
+"from_km": 362.86,
+"to_km": 369.22,
+"length_m": 6360,
+"dark": -12.7,
+"strip": 57
+},
+{
+"kind": "mauritania_empty",
+"date": "2026-03-04",
+"strip": 58
+},
+{
+"kind": "algeria_candidate",
+"section": 22,
+"date": "2026-09-01",
+"from_km": 221.6,
+"to_km": 223.82,
+"length_m": 2220,
+"dark": -9.0,
+"strip": 59
+},
+{
+"kind": "algeria_candidate",
+"section": 40,
+"date": "2026-03-13",
+"from_km": 409.73,
+"to_km": 411.18,
+"length_m": 1450,
+"dark": -28.0,
+"strip": 60
+},
+{
+"kind": "algeria_candidate",
+"section": 15,
+"date": "2026-02-03",
+"from_km": 155.14,
+"to_km": 156.14,
+"length_m": 1000,
+"dark": -10.0,
+"strip": 61
+},
+{
+"kind": "algeria_empty",
+"section": 21,
+"date": "2026-06-03",
+"from_km": 209.53,
+"to_km": 212.53,
+"strip": 62
+},
+{
+"kind": "algeria_candidate",
+"section": 19,
+"date": "2026-02-03",
+"from_km": 198.65,
+"to_km": 200.8,
+"length_m": 2150,
+"dark": -9.3,
+"strip": 63
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-11-28",
+"from_km": 363.19,
+"to_km": 365.35,
+"length_m": 2160,
+"dark": -13.1,
+"strip": 64
+},
+{
+"kind": "algeria_candidate",
+"section": 63,
+"date": "2026-10-14",
+"from_km": 638.48,
+"to_km": 639.88,
+"length_m": 1400,
+"dark": -12.3,
+"strip": 65
+},
+{
+"kind": "mauritania_train",
+"date": "2022-11-10",
+"length_m": 1930,
+"dark": -15.2,
+"strip": 66
+},
+{
+"kind": "mauritania_empty",
+"date": "2023-10-26",
+"strip": 67
+},
+{
+"kind": "mauritania_train",
+"date": "2024-02-23",
+"length_m": 1780,
+"dark": -16.7,
+"strip": 68
+},
+{
+"kind": "algeria_empty",
+"section": 55,
+"date": "2026-07-06",
+"from_km": 553.26,
+"to_km": 556.26,
+"strip": 69
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-02-16",
+"from_km": 608.2,
+"to_km": 610.77,
+"length_m": 2570,
+"dark": -9.7,
+"strip": 70
+},
+{
+"kind": "algeria_candidate",
+"section": 71,
+"date": "2026-09-12",
+"from_km": 710.07,
+"to_km": 714.41,
+"length_m": 4340,
+"dark": -9.3,
+"strip": 71
+},
+{
+"kind": "algeria_candidate",
+"section": 70,
+"date": "2026-07-24",
+"from_km": 698.21,
+"to_km": 707.27,
+"length_m": 9060,
+"dark": -10.1,
+"strip": 72
+},
+{
+"kind": "algeria_candidate",
+"section": 62,
+"date": "2026-11-28",
+"from_km": 629.2,
+"to_km": 631.01,
+"length_m": 1810,
+"dark": -10.6,
+"strip": 73
+},
+{
+"kind": "mauritania_empty",
+"date": "2026-06-12",
+"strip": 74
+},
+{
+"kind": "algeria_candidate",
+"section": 44,
+"date": "2026-11-28",
+"from_km": 440.54,
+"to_km": 447.99,
+"length_m": 7450,
+"dark": -10.2,
+"strip": 75
+},
+{
+"kind": "algeria_candidate",
+"section": 75,
+"date": "2026-08-25",
+"from_km": 756.27,
+"to_km": 757.84,
+"length_m": 1570,
+"dark": -13.8,
+"strip": 76
+},
+{
+"kind": "algeria_candidate",
+"section": 13,
+"date": "2026-12-25",
+"from_km": 135.74,
+"to_km": 137.6,
+"length_m": 1860,
+"dark": -9.3,
+"strip": 77
+},
+{
+"kind": "mauritania_train",
+"date": "2024-12-19",
+"length_m": 2280,
+"dark": -19.2,
+"strip": 78
+},
+{
+"kind": "algeria_candidate",
+"section": 58,
+"date": "2026-10-14",
+"from_km": 585.7,
+"to_km": 587.94,
+"length_m": 2240,
+"dark": -14.1,
+"strip": 79
+},
+{
+"kind": "algeria_candidate",
+"section": 6,
+"date": "2026-12-25",
+"from_km": 67.33,
+"to_km": 68.99,
+"length_m": 1660,
+"dark": -10.0,
+"strip": 80
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-11-28",
+"from_km": 365.55,
+"to_km": 366.59,
+"length_m": 1040,
+"dark": -12.2,
+"strip": 81
+},
+{
+"kind": "algeria_empty",
+"section": 16,
+"date": "2026-06-08",
+"from_km": 159.72,
+"to_km": 162.72,
+"strip": 82
+},
+{
+"kind": "algeria_empty",
+"section": 83,
+"date": "2026-08-13",
+"from_km": 836.64,
+"to_km": 839.64,
+"strip": 83
+},
+{
+"kind": "algeria_candidate",
+"section": 27,
+"date": "2026-02-03",
+"from_km": 270.13,
+"to_km": 273.58,
+"length_m": 3450,
+"dark": -11.1,
+"strip": 84
+},
+{
+"kind": "algeria_empty",
+"section": 28,
+"date": "2026-11-30",
+"from_km": 286.62,
+"to_km": 289.62,
+"strip": 85
+},
+{
+"kind": "algeria_empty",
+"section": 34,
+"date": "2026-04-04",
+"from_km": 346.23,
+"to_km": 349.23,
+"strip": 86
+},
+{
+"kind": "algeria_candidate",
+"section": 58,
+"date": "2026-10-04",
+"from_km": 585.7,
+"to_km": 588.05,
+"length_m": 2350,
+"dark": -9.1,
+"strip": 87
+},
+{
+"kind": "mauritania_empty",
+"date": "2022-03-20",
+"strip": 88
+},
+{
+"kind": "mauritania_train",
+"date": "2023-04-24",
+"length_m": 1380,
+"dark": -9.0,
+"strip": 89
+},
+{
+"kind": "algeria_candidate",
+"section": 57,
+"date": "2026-11-28",
+"from_km": 576.71,
+"to_km": 578.38,
+"length_m": 1670,
+"dark": -12.8,
+"strip": 90
+},
+{
+"kind": "mauritania_empty",
+"date": "2023-04-19",
+"strip": 91
+},
+{
+"kind": "mauritania_train",
+"date": "2024-07-27",
+"length_m": 1000,
+"dark": -14.6,
+"strip": 92
+},
+{
+"kind": "mauritania_train",
+"date": "2025-02-17",
+"length_m": 2110,
+"dark": -16.7,
+"strip": 93
+},
+{
+"kind": "algeria_candidate",
+"section": 6,
+"date": "2026-03-05",
+"from_km": 69.12,
+"to_km": 70.14,
+"length_m": 1020,
+"dark": -10.6,
+"strip": 94
+},
+{
+"kind": "algeria_candidate",
+"section": 27,
+"date": "2026-02-23",
+"from_km": 272.35,
+"to_km": 273.37,
+"length_m": 1020,
+"dark": -9.8,
+"strip": 95
+},
+{
+"kind": "algeria_candidate",
+"section": 30,
+"date": "2026-10-01",
+"from_km": 302.68,
+"to_km": 304.18,
+"length_m": 1500,
+"dark": -9.9,
+"strip": 96
+},
+{
+"kind": "mauritania_train",
+"date": "2025-10-20",
+"length_m": 1650,
+"dark": -15.6,
+"strip": 97
+},
+{
+"kind": "algeria_candidate",
+"section": 44,
+"date": "2026-12-23",
+"from_km": 440.55,
+"to_km": 447.99,
+"length_m": 7440,
+"dark": -9.9,
+"strip": 98
+},
+{
+"kind": "mauritania_train",
+"date": "2024-11-29",
+"length_m": 1940,
+"dark": -17.4,
+"strip": 99
+},
+{
+"kind": "algeria_candidate",
+"section": 34,
+"date": "2026-02-13",
+"from_km": 346.46,
+"to_km": 348.22,
+"length_m": 1760,
+"dark": -10.0,
+"strip": 100
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-11-28",
+"from_km": 608.2,
+"to_km": 610.77,
+"length_m": 2570,
+"dark": -11.1,
+"strip": 101
+},
+{
+"kind": "algeria_empty",
+"section": 13,
+"date": "2026-08-12",
+"from_km": 139.35,
+"to_km": 142.35,
+"strip": 102
+},
+{
+"kind": "algeria_candidate",
+"section": 4,
+"date": "2026-04-04",
+"from_km": 43.06,
+"to_km": 45.77,
+"length_m": 2710,
+"dark": -11.3,
+"strip": 103
+},
+{
+"kind": "algeria_candidate",
+"section": 6,
+"date": "2026-02-03",
+"from_km": 69.2,
+"to_km": 70.43,
+"length_m": 1230,
+"dark": -11.8,
+"strip": 104
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-02-01",
+"from_km": 362.76,
+"to_km": 369.22,
+"length_m": 6460,
+"dark": -14.3,
+"strip": 105
+},
+{
+"kind": "algeria_empty",
+"section": 90,
+"date": "2026-03-28",
+"from_km": 910.01,
+"to_km": 913.01,
+"strip": 106
+},
+{
+"kind": "algeria_candidate",
+"section": 5,
+"date": "2026-12-05",
+"from_km": 52.03,
+"to_km": 53.23,
+"length_m": 1200,
+"dark": -9.0,
+"strip": 107
+},
+{
+"kind": "algeria_empty",
+"section": 82,
+"date": "2026-12-21",
+"from_km": 822.67,
+"to_km": 825.67,
+"strip": 108
+},
+{
+"kind": "algeria_candidate",
+"section": 68,
+"date": "2026-07-24",
+"from_km": 683.89,
+"to_km": 694.21,
+"length_m": 10320,
+"dark": -10.9,
+"strip": 109
+},
+{
+"kind": "algeria_empty",
+"section": 88,
+"date": "2026-08-18",
+"from_km": 883.48,
+"to_km": 886.48,
+"strip": 110
+},
+{
+"kind": "algeria_candidate",
+"section": 43,
+"date": "2026-11-28",
+"from_km": 428.21,
+"to_km": 434.61,
+"length_m": 6400,
+"dark": -13.1,
+"strip": 111
+},
+{
+"kind": "mauritania_empty",
+"date": "2026-08-01",
+"strip": 112
+},
+{
+"kind": "algeria_candidate",
+"section": 50,
+"date": "2026-11-28",
+"from_km": 502.48,
+"to_km": 508.29,
+"length_m": 5810,
+"dark": -10.2,
+"strip": 113
+},
+{
+"kind": "algeria_candidate",
+"section": 50,
+"date": "2026-09-24",
+"from_km": 504.04,
+"to_km": 508.28,
+"length_m": 4240,
+"dark": -9.7,
+"strip": 114
+},
+{
+"kind": "algeria_candidate",
+"section": 63,
+"date": "2026-08-05",
+"from_km": 640.19,
+"to_km": 641.97,
+"length_m": 1780,
+"dark": -9.5,
+"strip": 115
+},
+{
+"kind": "mauritania_empty",
+"date": "2025-05-15",
+"strip": 116
+},
+{
+"kind": "mauritania_train",
+"date": "2022-11-05",
+"length_m": 1110,
+"dark": -14.9,
+"strip": 117
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-02-21",
+"from_km": 363.18,
+"to_km": 364.46,
+"length_m": 1280,
+"dark": -12.3,
+"strip": 118
+},
+{
+"kind": "mauritania_empty",
+"date": "2026-03-29",
+"strip": 119
+},
+{
+"kind": "algeria_candidate",
+"section": 11,
+"date": "2026-02-03",
+"from_km": 113.07,
+"to_km": 114.51,
+"length_m": 1440,
+"dark": -9.8,
+"strip": 120
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-09-17",
+"from_km": 814.85,
+"to_km": 815.9,
+"length_m": 1050,
+"dark": -10.4,
+"strip": 121
+},
+{
+"kind": "algeria_candidate",
+"section": 71,
+"date": "2026-07-24",
+"from_km": 710.07,
+"to_km": 714.44,
+"length_m": 4370,
+"dark": -10.3,
+"strip": 122
+},
+{
+"kind": "algeria_candidate",
+"section": 33,
+"date": "2026-02-13",
+"from_km": 332.24,
+"to_km": 334.64,
+"length_m": 2400,
+"dark": -9.3,
+"strip": 123
+},
+{
+"kind": "mauritania_train",
+"date": "2024-05-18",
+"length_m": 1560,
+"dark": -10.1,
+"strip": 124
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-03-28",
+"from_km": 601.63,
+"to_km": 603.44,
+"length_m": 1810,
+"dark": -9.2,
+"strip": 125
+},
+{
+"kind": "algeria_empty",
+"section": 61,
+"date": "2026-03-08",
+"from_km": 620.99,
+"to_km": 623.99,
+"strip": 126
+},
+{
+"kind": "algeria_empty",
+"section": 18,
+"date": "2026-10-01",
+"from_km": 183.63,
+"to_km": 186.63,
+"strip": 127
+},
+{
+"kind": "algeria_candidate",
+"section": 14,
+"date": "2026-02-03",
+"from_km": 142.64,
+"to_km": 146.81,
+"length_m": 4170,
+"dark": -9.8,
+"strip": 128
+},
+{
+"kind": "mauritania_empty",
+"date": "2026-04-08",
+"strip": 129
+},
+{
+"kind": "algeria_candidate",
+"section": 5,
+"date": "2026-10-06",
+"from_km": 50.41,
+"to_km": 53.25,
+"length_m": 2840,
+"dark": -11.8,
+"strip": 130
+},
+{
+"kind": "algeria_empty",
+"section": 80,
+"date": "2026-08-13",
+"from_km": 805.11,
+"to_km": 808.11,
+"strip": 131
+},
+{
+"kind": "algeria_candidate",
+"section": 69,
+"date": "2026-07-24",
+"from_km": 688.21,
+"to_km": 704.21,
+"length_m": 16000,
+"dark": -9.4,
+"strip": 132
+},
+{
+"kind": "algeria_candidate",
+"section": 93,
+"date": "2026-08-05",
+"from_km": 935.95,
+"to_km": 942.98,
+"length_m": 7030,
+"dark": -9.9,
+"strip": 133
+},
+{
+"kind": "algeria_empty",
+"section": 42,
+"date": "2026-11-13",
+"from_km": 422.29,
+"to_km": 425.29,
+"strip": 134
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-12-26",
+"from_km": 814.85,
+"to_km": 817.49,
+"length_m": 2640,
+"dark": -9.4,
+"strip": 135
+},
+{
+"kind": "algeria_candidate",
+"section": 11,
+"date": "2026-02-18",
+"from_km": 120.33,
+"to_km": 121.35,
+"length_m": 1020,
+"dark": -13.3,
+"strip": 136
+},
+{
+"kind": "algeria_candidate",
+"section": 42,
+"date": "2026-02-01",
+"from_km": 422.95,
+"to_km": 425.24,
+"length_m": 2290,
+"dark": -10.3,
+"strip": 137
+},
+{
+"kind": "algeria_empty",
+"section": 60,
+"date": "2026-11-20",
+"from_km": 603.47,
+"to_km": 606.47,
+"strip": 138
+},
+{
+"kind": "algeria_candidate",
+"section": 27,
+"date": "2026-12-25",
+"from_km": 272.32,
+"to_km": 273.53,
+"length_m": 1210,
+"dark": -11.9,
+"strip": 139
+},
+{
+"kind": "algeria_candidate",
+"section": 43,
+"date": "2026-12-23",
+"from_km": 428.21,
+"to_km": 434.61,
+"length_m": 6400,
+"dark": -11.1,
+"strip": 140
+},
+{
+"kind": "mauritania_train",
+"date": "2024-09-10",
+"length_m": 1510,
+"dark": -11.5,
+"strip": 141
+},
+{
+"kind": "algeria_candidate",
+"section": 70,
+"date": "2026-02-01",
+"from_km": 702.64,
+"to_km": 707.27,
+"length_m": 4630,
+"dark": -11.4,
+"strip": 142
+},
+{
+"kind": "algeria_candidate",
+"section": 60,
+"date": "2026-02-16",
+"from_km": 598.21,
+"to_km": 607.91,
+"length_m": 9700,
+"dark": -9.7,
+"strip": 143
+},
+{
+"kind": "algeria_candidate",
+"section": 7,
+"date": "2026-03-15",
+"from_km": 76.17,
+"to_km": 79.68,
+"length_m": 3510,
+"dark": -12.5,
+"strip": 144
+},
+{
+"kind": "mauritania_train",
+"date": "2026-01-18",
+"length_m": 2090,
+"dark": -18.3,
+"strip": 145
+},
+{
+"kind": "algeria_candidate",
+"section": 28,
+"date": "2026-07-03",
+"from_km": 286.4,
+"to_km": 290.0,
+"length_m": 3600,
+"dark": -9.1,
+"strip": 146
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-03-08",
+"from_km": 814.85,
+"to_km": 817.43,
+"length_m": 2580,
+"dark": -10.6,
+"strip": 147
+},
+{
+"kind": "algeria_candidate",
+"section": 13,
+"date": "2026-10-16",
+"from_km": 135.74,
+"to_km": 137.0,
+"length_m": 1260,
+"dark": -9.4,
+"strip": 148
+},
+{
+"kind": "mauritania_empty",
+"date": "2022-11-05",
+"strip": 149
+},
+{
+"kind": "mauritania_train",
+"date": "2023-03-10",
+"length_m": 1740,
+"dark": -15.5,
+"strip": 150
+},
+{
+"kind": "algeria_candidate",
+"section": 23,
+"date": "2026-09-01",
+"from_km": 237.51,
+"to_km": 241.68,
+"length_m": 4170,
+"dark": -9.3,
+"strip": 151
+},
+{
+"kind": "algeria_candidate",
+"section": 26,
+"date": "2026-12-25",
+"from_km": 265.56,
+"to_km": 269.26,
+"length_m": 3700,
+"dark": -10.4,
+"strip": 152
+},
+{
+"kind": "mauritania_empty",
+"date": "2025-05-28",
+"strip": 153
+},
+{
+"kind": "algeria_candidate",
+"section": 12,
+"date": "2026-02-03",
+"from_km": 118.88,
+"to_km": 124.83,
+"length_m": 5950,
+"dark": -9.8,
+"strip": 154
+},
+{
+"kind": "algeria_candidate",
+"section": 15,
+"date": "2026-12-25",
+"from_km": 159.39,
+"to_km": 162.0,
+"length_m": 2610,
+"dark": -9.8,
+"strip": 155
+},
+{
+"kind": "algeria_empty",
+"section": 38,
+"date": "2026-05-17",
+"from_km": 385.31,
+"to_km": 388.31,
+"strip": 156
+},
+{
+"kind": "algeria_empty",
+"section": 53,
+"date": "2026-11-20",
+"from_km": 530.77,
+"to_km": 533.77,
+"strip": 157
+},
+{
+"kind": "algeria_empty",
+"section": 47,
+"date": "2026-08-15",
+"from_km": 473.63,
+"to_km": 476.63,
+"strip": 158
+},
+{
+"kind": "algeria_candidate",
+"section": 65,
+"date": "2026-08-05",
+"from_km": 658.26,
+"to_km": 659.97,
+"length_m": 1710,
+"dark": -12.9,
+"strip": 159
+},
+{
+"kind": "algeria_candidate",
+"section": 6,
+"date": "2026-04-24",
+"from_km": 61.24,
+"to_km": 62.57,
+"length_m": 1330,
+"dark": -11.3,
+"strip": 160
+},
+{
+"kind": "algeria_candidate",
+"section": 43,
+"date": "2026-11-28",
+"from_km": 437.31,
+"to_km": 440.37,
+"length_m": 3060,
+"dark": -10.0,
+"strip": 161
+},
+{
+"kind": "algeria_candidate",
+"section": 71,
+"date": "2026-02-01",
+"from_km": 719.47,
+"to_km": 720.61,
+"length_m": 1140,
+"dark": -10.8,
+"strip": 162
+},
+{
+"kind": "algeria_empty",
+"section": 86,
+"date": "2026-07-29",
+"from_km": 869.27,
+"to_km": 872.27,
+"strip": 163
+},
+{
+"kind": "algeria_candidate",
+"section": 81,
+"date": "2026-09-07",
+"from_km": 816.06,
+"to_km": 817.12,
+"length_m": 1060,
+"dark": -9.8,
+"strip": 164
+},
+{
+"kind": "algeria_empty",
+"section": 71,
+"date": "2026-10-19",
+"from_km": 720.56,
+"to_km": 723.56,
+"strip": 165
+},
+{
+"kind": "mauritania_empty",
+"date": "2023-03-05",
+"strip": 166
+},
+{
+"kind": "algeria_empty",
+"section": 73,
+"date": "2026-05-17",
+"from_km": 739.38,
+"to_km": 742.38,
+"strip": 167
+},
+{
+"kind": "algeria_empty",
+"section": 89,
+"date": "2026-11-21",
+"from_km": 891.09,
+"to_km": 894.09,
+"strip": 168
+},
+{
+"kind": "mauritania_train",
+"date": "2025-07-27",
+"length_m": 1890,
+"dark": -9.6,
+"strip": 169
+},
+{
+"kind": "algeria_candidate",
+"section": 50,
+"date": "2026-02-01",
+"from_km": 508.47,
+"to_km": 511.88,
+"length_m": 3410,
+"dark": -10.6,
+"strip": 170
+},
+{
+"kind": "mauritania_empty",
+"date": "2025-01-28",
+"strip": 171
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-12-03",
+"from_km": 363.2,
+"to_km": 364.43,
+"length_m": 1230,
+"dark": -13.1,
+"strip": 172
+},
+{
+"kind": "mauritania_train",
+"date": "2022-11-30",
+"length_m": 2060,
+"dark": -18.2,
+"strip": 173
+},
+{
+"kind": "algeria_candidate",
+"section": 23,
+"date": "2026-09-01",
+"from_km": 231.01,
+"to_km": 234.12,
+"length_m": 3110,
+"dark": -10.0,
+"strip": 174
+},
+{
+"kind": "mauritania_train",
+"date": "2022-11-20",
+"length_m": 2310,
+"dark": -14.5,
+"strip": 175
+},
+{
+"kind": "algeria_empty",
+"section": 49,
+"date": "2026-06-01",
+"from_km": 488.36,
+"to_km": 491.36,
+"strip": 176
+},
+{
+"kind": "algeria_candidate",
+"section": 66,
+"date": "2026-02-01",
+"from_km": 670.04,
+"to_km": 671.06,
+"length_m": 1020,
+"dark": -9.4,
+"strip": 177
+},
+{
+"kind": "algeria_candidate",
+"section": 38,
+"date": "2026-02-01",
+"from_km": 384.12,
+"to_km": 392.59,
+"length_m": 8470,
+"dark": -10.3,
+"strip": 178
+},
+{
+"kind": "algeria_candidate",
+"section": 36,
+"date": "2026-10-29",
+"from_km": 363.2,
+"to_km": 364.44,
+"length_m": 1240,
+"dark": -12.9,
+"strip": 179
+},
+{
+"kind": "algeria_candidate",
+"section": 44,
+"date": "2026-02-01",
+"from_km": 440.52,
+"to_km": 447.99,
+"length_m": 7470,
+"dark": -10.0,
+"strip": 180
+}
+]

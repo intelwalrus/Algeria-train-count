@@ -1,0 +1,181 @@
+strip,what_it_was,date,from_km,to_km,length_m,intelwalrus,claude,agree
+1,mauritania empty,2024-05-18,,,,train,no train,no
+2,algeria candidate,2026-12-05,245.95,247.32,1370,train,no train,no
+3,algeria candidate,2026-07-21,925.38,926.79,1410,no train,no train,yes
+4,mauritania empty,2025-06-04,,,,no train,no train,yes
+5,algeria candidate,2026-02-01,560.08,561.72,1640,no train,no train,yes
+6,mauritania empty,2022-03-05,,,,no train,no train,yes
+7,algeria candidate,2026-11-28,596.17,601.94,5770,no train,no train,yes
+8,algeria empty,2026-06-01,518.67,521.67,,no train,no train,yes
+9,mauritania empty,2022-11-30,,,,no train,no train,yes
+10,algeria empty,2026-07-16,458.78,461.78,,no train,no train,yes
+11,algeria candidate,2026-02-03,128.06,129.95,1890,no train,no train,yes
+12,mauritania train,2024-03-29,,,1590,train,train,yes
+13,algeria candidate,2026-02-01,418.08,420.56,2480,no train,no train,yes
+14,algeria candidate,2026-09-06,246.06,247.29,1230,no train,no train,yes
+15,algeria candidate,2026-12-05,272.34,273.40,1060,no train,no train,yes
+16,algeria empty,2026-08-02,231.21,234.21,,no train,no train,yes
+17,algeria empty,2026-06-06,487.80,490.80,,no train,no train,yes
+18,algeria empty,2026-09-09,654.89,657.89,,no train,no train,yes
+19,algeria candidate,2026-10-16,63.06,65.05,1990,no train,no train,yes
+20,algeria candidate,2026-07-13,405.14,406.53,1390,no train,no train,yes
+21,mauritania train,2022-10-16,,,2220,train,train,yes
+22,algeria candidate,2026-02-03,294.00,296.52,2520,no train,no train,yes
+23,mauritania train,2024-07-17,,,1470,train,train,yes
+24,algeria candidate,2026-11-28,585.70,590.08,4380,no train,no train,yes
+25,algeria candidate,2026-04-17,607.01,608.58,1570,no train,no train,yes
+26,algeria candidate,2026-12-23,585.70,587.87,2170,no train,no train,yes
+27,algeria candidate,2026-11-28,486.37,492.50,6130,no train,no train,yes
+28,algeria candidate,2026-02-01,683.89,688.65,4760,no train,no train,yes
+29,algeria empty,2026-07-29,683.67,686.67,,no train,no train,yes
+30,algeria candidate,2026-10-11,493.21,494.78,1570,no train,no train,yes
+31,algeria candidate,2026-02-01,619.91,621.98,2070,no train,no train,yes
+32,mauritania empty,2022-08-02,,,,no train,no train,yes
+33,algeria empty,2026-02-21,919.58,922.58,,no train,no train,yes
+34,algeria candidate,2026-08-13,822.12,824.00,1880,no train,no train,yes
+35,algeria candidate,2026-04-14,11.64,15.34,3700,no train,no train,yes
+36,algeria candidate,2026-03-15,186.16,187.20,1040,no train,no train,yes
+37,algeria candidate,2026-02-01,710.07,714.63,4560,no train,no train,yes
+38,algeria empty,2026-09-01,924.77,927.77,,no train,no train,yes
+39,algeria empty,2026-10-14,547.63,550.63,,no train,no train,yes
+40,algeria candidate,2026-10-16,43.06,45.97,2910,no train,no train,yes
+41,algeria candidate,2026-10-04,814.85,817.96,3110,no train,no train,yes
+42,mauritania empty,2023-12-30,,,,no train,no train,yes
+43,algeria candidate,2026-03-16,814.85,817.42,2570,no train,no train,yes
+44,algeria empty,2026-06-03,258.61,261.61,,no train,no train,yes
+45,algeria candidate,2026-12-25,18.09,20.94,2850,no train,no train,yes
+46,mauritania train,2025-01-03,,,1140,train,train,yes
+47,algeria candidate,2026-07-24,814.85,817.43,2580,no train,no train,yes
+48,algeria candidate,2026-03-28,597.36,601.47,4110,no train,no train,yes
+49,algeria candidate,2026-09-29,596.17,601.69,5520,no train,no train,yes
+50,mauritania empty,2024-03-29,,,,no train,no train,yes
+51,algeria candidate,2026-03-30,165.00,168.02,3020,no train,no train,yes
+52,algeria candidate,2026-02-01,598.21,609.97,11760,no train,no train,yes
+53,algeria candidate,2026-11-28,515.96,523.09,7130,no train,no train,yes
+54,algeria empty,2026-06-01,587.86,590.86,,no train,no train,yes
+55,algeria candidate,2026-02-01,622.62,624.81,2190,no train,no train,yes
+56,algeria candidate,2026-12-21,814.85,816.99,2140,no train,no train,yes
+57,algeria candidate,2026-02-16,362.86,369.22,6360,no train,no train,yes
+58,mauritania empty,2026-03-04,,,,no train,no train,yes
+59,algeria candidate,2026-09-01,221.60,223.82,2220,no train,no train,yes
+60,algeria candidate,2026-03-13,409.73,411.18,1450,no train,no train,yes
+61,algeria candidate,2026-02-03,155.14,156.14,1000,no train,no train,yes
+62,algeria empty,2026-06-03,209.53,212.53,,no train,no train,yes
+63,algeria candidate,2026-02-03,198.65,200.80,2150,no train,no train,yes
+64,algeria candidate,2026-11-28,363.19,365.35,2160,no train,no train,yes
+65,algeria candidate,2026-10-14,638.48,639.88,1400,no train,no train,yes
+66,mauritania train,2022-11-10,,,1930,train,train,yes
+67,mauritania empty,2023-10-26,,,,no train,no train,yes
+68,mauritania train,2024-02-23,,,1780,train,train,yes
+69,algeria empty,2026-07-06,553.26,556.26,,no train,no train,yes
+70,algeria candidate,2026-02-16,608.20,610.77,2570,no train,no train,yes
+71,algeria candidate,2026-09-12,710.07,714.41,4340,no train,no train,yes
+72,algeria candidate,2026-07-24,698.21,707.27,9060,no train,no train,yes
+73,algeria candidate,2026-11-28,629.20,631.01,1810,no train,no train,yes
+74,mauritania empty,2026-06-12,,,,no train,no train,yes
+75,algeria candidate,2026-11-28,440.54,447.99,7450,no train,no train,yes
+76,algeria candidate,2026-08-25,756.27,757.84,1570,no train,no train,yes
+77,algeria candidate,2026-12-25,135.74,137.60,1860,no train,no train,yes
+78,mauritania train,2024-12-19,,,2280,train,train,yes
+79,algeria candidate,2026-10-14,585.70,587.94,2240,no train,no train,yes
+80,algeria candidate,2026-12-25,67.33,68.99,1660,no train,no train,yes
+81,algeria candidate,2026-11-28,365.55,366.59,1040,no train,no train,yes
+82,algeria empty,2026-06-08,159.72,162.72,,no train,no train,yes
+83,algeria empty,2026-08-13,836.64,839.64,,no train,no train,yes
+84,algeria candidate,2026-02-03,270.13,273.58,3450,no train,no train,yes
+85,algeria empty,2026-11-30,286.62,289.62,,no train,no train,yes
+86,algeria empty,2026-04-04,346.23,349.23,,no train,no train,yes
+87,algeria candidate,2026-10-04,585.70,588.05,2350,no train,no train,yes
+88,mauritania empty,2022-03-20,,,,no train,no train,yes
+89,mauritania train,2023-04-24,,,1380,train,train,yes
+90,algeria candidate,2026-11-28,576.71,578.38,1670,no train,no train,yes
+91,mauritania empty,2023-04-19,,,,no train,no train,yes
+92,mauritania train,2024-07-27,,,1000,train,train,yes
+93,mauritania train,2025-02-17,,,2110,train,train,yes
+94,algeria candidate,2026-03-05,69.12,70.14,1020,no train,no train,yes
+95,algeria candidate,2026-02-23,272.35,273.37,1020,no train,no train,yes
+96,algeria candidate,2026-10-01,302.68,304.18,1500,no train,no train,yes
+97,mauritania train,2025-10-20,,,1650,train,train,yes
+98,algeria candidate,2026-12-23,440.55,447.99,7440,no train,no train,yes
+99,mauritania train,2024-11-29,,,1940,train,train,yes
+100,algeria candidate,2026-02-13,346.46,348.22,1760,no train,no train,yes
+101,algeria candidate,2026-11-28,608.20,610.77,2570,no train,no train,yes
+102,algeria empty,2026-08-12,139.35,142.35,,no train,no train,yes
+103,algeria candidate,2026-04-04,43.06,45.77,2710,no train,no train,yes
+104,algeria candidate,2026-02-03,69.20,70.43,1230,no train,no train,yes
+105,algeria candidate,2026-02-01,362.76,369.22,6460,no train,no train,yes
+106,algeria empty,2026-03-28,910.01,913.01,,no train,no train,yes
+107,algeria candidate,2026-12-05,52.03,53.23,1200,no train,no train,yes
+108,algeria empty,2026-12-21,822.67,825.67,,no train,no train,yes
+109,algeria candidate,2026-07-24,683.89,694.21,10320,no train,no train,yes
+110,algeria empty,2026-08-18,883.48,886.48,,no train,no train,yes
+111,algeria candidate,2026-11-28,428.21,434.61,6400,no train,no train,yes
+112,mauritania empty,2026-08-01,,,,no train,no train,yes
+113,algeria candidate,2026-11-28,502.48,508.29,5810,no train,no train,yes
+114,algeria candidate,2026-09-24,504.04,508.28,4240,no train,no train,yes
+115,algeria candidate,2026-08-05,640.19,641.97,1780,no train,no train,yes
+116,mauritania empty,2025-05-15,,,,no train,no train,yes
+117,mauritania train,2022-11-05,,,1110,train,train,yes
+118,algeria candidate,2026-02-21,363.18,364.46,1280,no train,no train,yes
+119,mauritania empty,2026-03-29,,,,no train,no train,yes
+120,algeria candidate,2026-02-03,113.07,114.51,1440,no train,no train,yes
+121,algeria candidate,2026-09-17,814.85,815.90,1050,no train,no train,yes
+122,algeria candidate,2026-07-24,710.07,714.44,4370,no train,no train,yes
+123,algeria candidate,2026-02-13,332.24,334.64,2400,no train,no train,yes
+124,mauritania train,2024-05-18,,,1560,no train,train,no
+125,algeria candidate,2026-03-28,601.63,603.44,1810,no train,no train,yes
+126,algeria empty,2026-03-08,620.99,623.99,,no train,no train,yes
+127,algeria empty,2026-10-01,183.63,186.63,,no train,no train,yes
+128,algeria candidate,2026-02-03,142.64,146.81,4170,no train,no train,yes
+129,mauritania empty,2026-04-08,,,,no train,no train,yes
+130,algeria candidate,2026-10-06,50.41,53.25,2840,no train,no train,yes
+131,algeria empty,2026-08-13,805.11,808.11,,no train,no train,yes
+132,algeria candidate,2026-07-24,688.21,704.21,16000,no train,no train,yes
+133,algeria candidate,2026-08-05,935.95,942.98,7030,no train,no train,yes
+134,algeria empty,2026-11-13,422.29,425.29,,no train,no train,yes
+135,algeria candidate,2026-12-26,814.85,817.49,2640,no train,no train,yes
+136,algeria candidate,2026-02-18,120.33,121.35,1020,no train,no train,yes
+137,algeria candidate,2026-02-01,422.95,425.24,2290,no train,no train,yes
+138,algeria empty,2026-11-20,603.47,606.47,,no train,no train,yes
+139,algeria candidate,2026-12-25,272.32,273.53,1210,no train,no train,yes
+140,algeria candidate,2026-12-23,428.21,434.61,6400,no train,no train,yes
+141,mauritania train,2024-09-10,,,1510,train,train,yes
+142,algeria candidate,2026-02-01,702.64,707.27,4630,no train,no train,yes
+143,algeria candidate,2026-02-16,598.21,607.91,9700,no train,no train,yes
+144,algeria candidate,2026-03-15,76.17,79.68,3510,no train,no train,yes
+145,mauritania train,2026-01-18,,,2090,train,train,yes
+146,algeria candidate,2026-07-03,286.40,290.00,3600,no train,no train,yes
+147,algeria candidate,2026-03-08,814.85,817.43,2580,no train,no train,yes
+148,algeria candidate,2026-10-16,135.74,137.00,1260,no train,no train,yes
+149,mauritania empty,2022-11-05,,,,no train,no train,yes
+150,mauritania train,2023-03-10,,,1740,train,train,yes
+151,algeria candidate,2026-09-01,237.51,241.68,4170,no train,no train,yes
+152,algeria candidate,2026-12-25,265.56,269.26,3700,no train,no train,yes
+153,mauritania empty,2025-05-28,,,,no train,no train,yes
+154,algeria candidate,2026-02-03,118.88,124.83,5950,no train,no train,yes
+155,algeria candidate,2026-12-25,159.39,162.00,2610,no train,no train,yes
+156,algeria empty,2026-05-17,385.31,388.31,,no train,no train,yes
+157,algeria empty,2026-11-20,530.77,533.77,,no train,no train,yes
+158,algeria empty,2026-08-15,473.63,476.63,,no train,no train,yes
+159,algeria candidate,2026-08-05,658.26,659.97,1710,no train,no train,yes
+160,algeria candidate,2026-04-24,61.24,62.57,1330,no train,no train,yes
+161,algeria candidate,2026-11-28,437.31,440.37,3060,no train,no train,yes
+162,algeria candidate,2026-02-01,719.47,720.61,1140,no train,no train,yes
+163,algeria empty,2026-07-29,869.27,872.27,,no train,no train,yes
+164,algeria candidate,2026-09-07,816.06,817.12,1060,no train,no train,yes
+165,algeria empty,2026-10-19,720.56,723.56,,no train,no train,yes
+166,mauritania empty,2023-03-05,,,,no train,no train,yes
+167,algeria empty,2026-05-17,739.38,742.38,,no train,no train,yes
+168,algeria empty,2026-11-21,891.09,894.09,,no train,no train,yes
+169,mauritania train,2025-07-27,,,1890,no train,train,no
+170,algeria candidate,2026-02-01,508.47,511.88,3410,no train,no train,yes
+171,mauritania empty,2025-01-28,,,,no train,no train,yes
+172,algeria candidate,2026-12-03,363.20,364.43,1230,no train,no train,yes
+173,mauritania train,2022-11-30,,,2060,train,train,yes
+174,algeria candidate,2026-09-01,231.01,234.12,3110,no train,no train,yes
+175,mauritania train,2022-11-20,,,2310,train,train,yes
+176,algeria empty,2026-06-01,488.36,491.36,,no train,no train,yes
+177,algeria candidate,2026-02-01,670.04,671.06,1020,no train,no train,yes
+178,algeria candidate,2026-02-01,384.12,392.59,8470,no train,no train,yes
+179,algeria candidate,2026-10-29,363.20,364.44,1240,no train,no train,yes
+180,algeria candidate,2026-02-01,440.52,447.99,7470,no train,no train,yes
