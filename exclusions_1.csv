@@ -1,0 +1,71 @@
+from_km,to_km,length_km,what,how_found,start_lat,start_lon,end_lat,end_lon
+11.21,11.55,0.34,possible passing track or yard,automatic,31.68790,-2.14910,31.68588,-2.14641
+15.34,18.08,2.74,possible passing track or yard,automatic,31.65481,-2.14773,31.63132,-2.15662
+26.75,29.62,2.87,possible passing track or yard,automatic,31.56350,-2.19974,31.54271,-2.21776
+35.41,43.06,7.65,possible passing track or yard,automatic,31.50921,-2.26000,31.45036,-2.29890
+70.49,76.17,5.68,possible passing track or yard,automatic,31.26119,-2.45969,31.21705,-2.48473
+87.55,97.40,9.85,possible passing track or yard,automatic,31.16548,-2.56659,31.09859,-2.63224
+99.77,104.80,5.03,Abadla station,automatic,31.07782,-2.63631,31.03689,-2.65525
+108.90,113.07,4.17,possible passing track or yard,automatic,31.01864,-2.69065,31.01082,-2.73175
+115.81,118.88,3.07,possible passing track or yard,automatic,30.99240,-2.75010,30.96929,-2.76779
+129.95,135.74,5.79,possible passing track or yard,automatic,30.89697,-2.82578,30.88737,-2.88263
+146.81,151.85,5.04,Hammaguir station,automatic,30.89574,-2.99795,30.90666,-3.04891
+156.14,159.39,3.25,possible passing track or yard,automatic,30.89027,-3.08903,30.87821,-3.12001
+162.30,165.00,2.70,possible passing track or yard,automatic,30.87533,-3.14999,30.86881,-3.17653
+170.27,173.01,2.74,possible passing track or yard,automatic,30.84950,-3.22670,30.83268,-3.24736
+177.29,180.95,3.66,possible passing track or yard,automatic,30.80074,-3.27202,30.77114,-3.28891
+225.75,230.93,5.18,possible passing track or yard,automatic,30.41984,-3.51275,30.39038,-3.55437
+234.12,236.94,2.82,possible passing track or yard,automatic,30.36719,-3.57386,30.34952,-3.59483
+251.72,258.57,6.85,possible passing track or yard,automatic,30.28744,-3.72297,30.23554,-3.75817
+261.72,265.20,3.48,possible passing track or yard,automatic,30.20916,-3.76941,30.18191,-3.78720
+274.52,283.51,8.99,possible passing track or yard,automatic,30.12476,-3.85430,30.06227,-3.91134
+290.00,294.00,4.00,possible passing track or yard,by eye,30.00686,-3.93094,29.97343,-3.94648
+296.52,299.13,2.61,possible passing track or yard,automatic,29.95140,-3.95288,29.92805,-3.95588
+304.66,307.33,2.67,possible passing track or yard,automatic,29.88036,-3.96886,29.85647,-3.97222
+318.20,322.57,4.37,Tabelbala station,automatic,29.76491,-4.00894,29.73299,-4.03544
+334.64,346.46,11.82,possible passing track or yard,automatic,29.65003,-4.11363,29.65718,-4.23212
+357.08,359.90,2.82,possible passing track or yard,automatic,29.65493,-4.33734,29.65322,-4.36515
+369.22,371.88,2.66,possible passing track or yard,automatic,29.61878,-4.44921,29.60116,-4.46784
+381.39,384.12,2.73,possible passing track or yard,automatic,29.54783,-4.54253,29.53403,-4.56585
+392.59,395.92,3.33,possible passing track or yard,automatic,29.50306,-4.64467,29.48544,-4.67133
+406.53,409.27,2.74,possible passing track or yard,automatic,29.40035,-4.71808,29.38469,-4.73991
+413.67,417.95,4.28,possible passing track or yard,automatic,29.35560,-4.76927,29.33876,-4.80790
+425.24,428.22,2.98,possible passing track or yard,automatic,29.30234,-4.86990,29.28481,-4.89315
+434.61,437.31,2.70,possible passing track or yard,automatic,29.24442,-4.93990,29.23439,-4.96461
+447.99,452.99,5.00,Hassi Khebi station,automatic,29.17081,-5.04196,29.16019,-5.09162
+478.30,481.19,2.89,possible passing track or yard,automatic,29.13988,-5.34132,29.13580,-5.37064
+483.45,486.37,2.92,possible passing track or yard,automatic,29.13375,-5.39373,29.12646,-5.42239
+497.69,502.48,4.79,possible passing track or yard,automatic,29.10827,-5.53266,29.09054,-5.57738
+511.88,515.96,4.08,possible passing track or yard,automatic,29.05525,-5.66511,29.03458,-5.69960
+535.08,539.46,4.38,possible passing track or yard,automatic,28.93759,-5.85777,28.91916,-5.89750
+542.21,546.43,4.22,possible passing track or yard,automatic,28.90523,-5.92082,28.88968,-5.96031
+571.20,574.09,2.89,possible passing track or yard,automatic,28.80061,-6.19021,28.78849,-6.21627
+578.38,585.70,7.32,possible passing track or yard,automatic,28.77173,-6.25553,28.73796,-6.31703
+591.28,596.17,4.89,possible passing track or yard,automatic,28.73506,-6.37215,28.71144,-6.41141
+610.77,619.91,9.14,possible passing track or yard,automatic,28.69560,-6.55637,28.66821,-6.63780
+624.81,629.20,4.39,possible passing track or yard,automatic,28.65885,-6.68677,28.64801,-6.72996
+632.23,635.52,3.29,possible passing track or yard,automatic,28.64313,-6.76042,28.64018,-6.79384
+643.10,646.14,3.04,possible passing track or yard,automatic,28.63299,-6.86971,28.62782,-6.90022
+650.32,654.91,4.59,Oum El Assel station,automatic,28.62407,-6.94265,28.60074,-6.98119
+660.61,663.33,2.72,possible passing track or yard,automatic,28.59726,-7.03913,28.59168,-7.06613
+680.77,683.89,3.12,possible passing track or yard,automatic,28.55009,-7.23806,28.54259,-7.26879
+707.27,710.07,2.80,possible passing track or yard,automatic,28.45892,-7.47392,28.43586,-7.48555
+715.78,719.47,3.69,possible passing track or yard,automatic,28.39827,-7.52537,28.37411,-7.55125
+725.27,731.51,6.24,possible passing track or yard,automatic,28.33153,-7.58518,28.28301,-7.61732
+735.48,738.08,2.60,possible passing track or yard,automatic,28.24743,-7.62174,28.22412,-7.62434
+746.80,749.63,2.83,possible passing track or yard,automatic,28.14593,-7.63331,28.12825,-7.65288
+775.74,779.12,3.38,possible passing track or yard,automatic,27.99314,-7.85625,27.99400,-7.88929
+782.57,785.44,2.87,possible passing track or yard,automatic,27.97655,-7.91684,27.95793,-7.93705
+787.71,793.70,5.99,possible passing track or yard,automatic,27.94203,-7.95142,27.91899,-8.00399
+801.94,804.57,2.63,possible passing track or yard,automatic,27.84880,-8.00635,27.82723,-8.01737
+811.87,814.85,2.98,possible passing track or yard,automatic,27.77138,-8.04749,27.75607,-8.07117
+818.62,822.12,3.50,possible passing track or yard,automatic,27.72236,-8.07429,27.69081,-8.07517
+824.65,835.80,11.15,Tindouf station,by eye,27.66799,-8.07584,27.56766,-8.07314
+842.62,848.36,5.74,possible passing track or yard,automatic,27.50645,-8.06635,27.45570,-8.05712
+860.05,862.96,2.91,possible passing track or yard,automatic,27.38536,-7.96968,27.37383,-7.94348
+877.61,881.92,4.31,possible passing track or yard,automatic,27.31217,-7.81790,27.28815,-7.78367
+902.30,907.00,4.70,possible passing track or yard,by eye,27.18045,-7.61712,27.15412,-7.57996
+914.59,917.26,2.67,possible passing track or yard,automatic,27.10608,-7.52582,27.08463,-7.51435
+922.58,925.38,2.80,possible passing track or yard,automatic,27.04032,-7.49492,27.01864,-7.48048
+928.69,933.83,5.14,possible passing track or yard,automatic,26.99670,-7.45792,26.95583,-7.43826
+946.00,948.95,2.95,Gara Djebilet mine terminal,by eye,26.84792,-7.45207,26.82319,-7.44894
