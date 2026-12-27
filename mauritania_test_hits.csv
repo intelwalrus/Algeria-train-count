@@ -1,0 +1,27 @@
+date,length_m,average_darkness_percent,verdict_by_eye,reason_rejected
+2022-08-02,2060,-9.2,rejected,track darker by season
+2022-08-27,1030,-10.3,rejected,track darker by season
+2022-10-16,2220,-17.2,train,
+2022-11-05,1110,-14.9,train,
+2022-11-10,1930,-15.2,train,
+2022-11-20,2310,-14.5,train,
+2022-11-30,2060,-18.2,train,
+2023-03-10,1740,-15.5,train,
+2023-04-14,1140,-9.6,rejected,cloud shadow
+2023-04-24,1380,-9.0,train,
+2023-05-09,1940,-9.3,rejected,track darker by season
+2023-07-23,1670,-14.3,rejected,cloud
+2024-02-23,1780,-16.7,train,
+2024-03-29,1590,-11.9,train,
+2024-05-18,1560,-10.1,train,
+2024-07-17,1370,-11.3,rejected,track darker by season
+2024-07-17,1470,-11.8,train,
+2024-07-27,1000,-14.6,train,
+2024-09-10,1510,-11.5,train,
+2024-11-29,1940,-17.4,train,
+2024-12-19,2280,-19.2,train,
+2025-01-03,1140,-13.9,train,
+2025-02-17,2110,-16.7,train,
+2025-07-27,1890,-9.6,train,
+2025-10-20,1650,-15.6,train,
+2026-01-18,2090,-18.3,train,
